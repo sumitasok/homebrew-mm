@@ -1,9 +1,13 @@
 class Mm < Formula
   desc "Engineer collection tool: init a repo catalog and sync initiatives"
   homepage "https://github.com/sumitasok/meta-meta"
-  url "https://api.github.com/repos/sumitasok/meta-meta/tarball/v0.10.0"
-  sha256 "a66387084a2c7c37215edfeb8f9c89a53b36d865938317937f6fd40cf025523d"
-  head "https://github.com/sumitasok/meta-meta.git", branch: "cursor/mm-root-control-plane-fa24"
+  # The source repository is private, so Homebrew fetches the tag over SSH.
+  url "git@github.com:sumitasok/meta-meta.git",
+      using:    :git,
+      tag:      "v0.10.0",
+      revision: "473eeb948ac6173f06f12213e4ffb87d3eb8aa44"
+  version "0.10.0"
+  head "git@github.com:sumitasok/meta-meta.git", branch: "cursor/mm-root-control-plane-fa24"
 
   depends_on "python@3.13"
 

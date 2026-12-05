@@ -1,8 +1,8 @@
 class Mm < Formula
   desc "Engineer collection tool: init a repo catalog and sync initiatives"
   homepage "https://github.com/sumitasok/meta-meta"
-  url "https://github.com/sumitasok/meta-meta/archive/refs/tags/v0.10.0.tar.gz"
-  sha256 "608e2a7db880657bc20649eff7565a8d4202b86bc5675cb14fac8d7737f165d2"
+  url "https://api.github.com/repos/sumitasok/meta-meta/tarball/v0.10.0"
+  sha256 "a66387084a2c7c37215edfeb8f9c89a53b36d865938317937f6fd40cf025523d"
   head "https://github.com/sumitasok/meta-meta.git", branch: "cursor/mm-root-control-plane-fa24"
 
   depends_on "python@3.13"
